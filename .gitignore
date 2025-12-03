@@ -1,0 +1,36 @@
+# Flutter/Dart
+/build
+/.dart_tool
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/.packages
+*.log
+
+# Android
+/android/key.properties
+/android/app/key.jks
+/android/app/.gradle
+/android/app/build
+/android/build
+/android/gradle
+/android/gradle.properties
+/android/local.properties
+
+# iOS
+/ios/Flutter/
+/ios/Runner.xcworkspace
+/ios/Runner.xcodeproj/project.xcworkspace
+/ios/Runner.xcodeproj/xcuserdata
+/ios/Flutter/Flutter.podspec
+/ios/Pods/
+/ios/.symlinks/
+/ios/Runner/build/
+/ios/Flutter/App.framework
+
+# Windows
+/windows/Flutter/Generated/
+/windows/build/
+
+# General
+.DS_Store
+Thumbs.db
